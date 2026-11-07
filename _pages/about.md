@@ -10,6 +10,7 @@ I am a third year Ph.D. student at Pennsylvania State University. I am currently
 If you have any question about my information, please contact me via my email: longnguyen@psu.edu.
 
 ## News
+- **[Nov 2026]** Our paper [Ulam Rank Aggregation Is Hard to Approximate for Four Rankings](https://arxiv.org/abs/2609.05874) is accepted to [ITCS 2027](https://itcs-conf.org/).
 - **[Sept 2026]** I passed the Comprehensive Exam, presenting about [Data Aggregation: Strings and Clusterings](/talks/dataggregation_thesisproposal).
 - **[July 2026]** I attended DIMACS's [Workshop on Algebraic Techniques in Fine-Grained Complexity](https://dimacs.rutgers.edu/dimacsevents/workshop-details/dimacs-workshop-on-algebraic-techniques-in-fine-gr) and [Workshop on Fine-Grained Complexity of String Problems](https://dimacs.rutgers.edu/dimacsevents/workshop-details/dimacs-workshop-on-fine-grained-complexity-of-stri).
 - **[July 2026]** I attended ICALP 2026 in London, presenting my paper [A Scalable and Unified Framework to Weighted Rank Aggregation
