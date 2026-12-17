@@ -13,8 +13,8 @@ authors:
     - Tien-Long Nguyen
     - Romina Nobahari
 arxiv_url: 'https://arxiv.org/abs/2506.08673'
-comments: ""
-personal_comments: "My first work with my Ph.D. advisor, cheers !!!"
+comments: "We study fair consensus clustering and closest fair clustering problems. We provide constant approximation algorithms and prove that these problems are NP-complete."
+personal_comments: "My first work with my Ph.D. advisor. Also, my first work that contains a hardness result. Cheers !!!"
 talks_by_coauthors:
   "Slide by Kushagra @ COLT 2026": "/files/slidesbycoauthors/COLT 2026 slides.pdf"
   "Recording Kushagra @ COLT 2026": "https://www.youtube.com/watch?v=kvJ2unCwtHA&t=890s"
