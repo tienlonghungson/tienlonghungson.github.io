@@ -1,0 +1,5 @@
+{% assign publication_abbrev = include.item.abbrev | strip %}
+{% if publication_abbrev != '' and publication_abbrev != true %}
+  {% assign publication_abbrev_color = site.data.publication_abbreviations[publication_abbrev] | default: "#2563eb" %}
+  <span class="publication-abbrev" style="--publication-abbrev-color: {{ publication_abbrev_color | escape }};">{{ publication_abbrev | escape }}</span>
+{% endif %}

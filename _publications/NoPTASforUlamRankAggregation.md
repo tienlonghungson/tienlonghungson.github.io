@@ -5,6 +5,7 @@ category: conferences
 # excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
 date: 2027-01-12
 venue: 'The 18th Innovations in Theoretical Computer Science, ITCS 2027'
+abbrev: 'ITCS'
 paperurl: 
 authors:
     - Sk Ruhul Azgor

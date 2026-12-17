@@ -5,6 +5,7 @@ category: conferences
 # excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
 date: 2023-04-01
 venue: 'IEEE 39th International Conference on Data Engineering, ICDE 2023'
+abbrev: 'ICDE'
 paperurl: 'https://ieeexplore.ieee.org/abstract/document/10184510'
 authors: 
     - Tran Ba Trung

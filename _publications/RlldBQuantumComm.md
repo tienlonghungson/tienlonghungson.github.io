@@ -5,6 +5,7 @@ category: conferences
 # excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
 date: 2022-06-01
 venue: 'IEEE International Symposium in Information Theory, ISIT 2022'
+abbrev: 'ISIT'
 paperurl: 'https://ieeexplore.ieee.org/abstract/document/9834795'
 authors:
     - Yeow Meng Chee

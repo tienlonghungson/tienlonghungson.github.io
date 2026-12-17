@@ -5,6 +5,7 @@ category: conferences
 # excerpt: 'This paper is about the number 1. The number 2 is left for future work.'
 date: 2026-03-01
 venue: '40th Annual AAAI Conference on Artificial Intelligence, AAAI 2026 (Oral Presentation)'
+abbrev: 'AAAI'
 paperurl: 
 authors:
     - Diptarka Chakraborty
